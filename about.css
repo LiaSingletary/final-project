@@ -1,0 +1,326 @@
+/* ---------- Page ---------- */
+
+body {
+    /* Colors used across the site */
+    --neutral: #cdc67e;
+    --darkest: #104121;
+    --darker: #738a3a;
+    --page-bg: #f6ffdf;
+    --text: #5e4d24;
+    --hover: #999461;
+    --white: #ffffff;
+
+    margin: 0;
+    background-color: var(--page-bg);
+    font-family: "Jura", sans-serif;
+    font-size: 28px;
+    color: var(--text);
+    zoom: 0.6;
+}
+
+
+/* ---------- Header ---------- */
+
+.site-header {
+    background-color: var(--page-bg);
+}
+
+/* Logo on the left, site title in the middle */
+.header-top {
+    display: flex;
+    align-items: center;
+    height: 202px;
+}
+
+.logo-link {
+    display: block;
+    margin-left: 24px;
+    width: 161px;
+}
+
+.logo {
+    display: block;
+    width: 161px;
+    height: 161px;
+}
+
+.site-title {
+    flex: 1;
+    margin: 0;
+    /* Right padding balances the logo so the title stays centered on the page */
+    padding-right: 185px;
+    font-family: "Britannic Bold", Georgia, serif;
+    font-size: 64px;
+    font-weight: 400;
+    text-align: center;
+    color: var(--darkest);
+}
+
+.title-italic {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-size: 64px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+/* ---------- Navigation ---------- */
+
+.nav-list {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-item {
+    flex: 1;
+}
+
+.nav-link {
+    display: block;
+    height: 73px;
+    line-height: 73px;
+    background-color: var(--neutral);
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.72px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* Hover color, also used to show which page you are on */
+.nav-link:hover,
+.nav-link-current {
+    background-color: var(--hover);
+    color: var(--neutral);
+}
+
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    min-height: 360px;
+    margin-top: 50px;
+    border-top: 37px solid var(--neutral);
+    background-image: url("images/footer.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.footer-address {
+    padding: 112px 75px 0 0;
+    font-family: "Jura", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    line-height: 30px;
+    text-align: right;
+    color: var(--white);
+}
+
+.footer-line {
+    margin: 0 0 30px 0;
+}
+
+
+/* =====================================================
+   ABOUT PAGE
+   Everything below is new, only used by about.html
+   ===================================================== */
+
+
+/* ---------- Portrait (two ovals with the photo inside) ---------- */
+
+/* The intro holds the portrait on the left and the name/contact info on the right */
+.about-intro {
+    display: flex;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+
+/* Big light oval */
+.portrait-outer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 538px;
+    height: 643px;
+    margin-left: 89px;
+    border-radius: 50%;
+    background-color: var(--neutral);
+}
+
+/* Smaller darker oval inside the big one */
+.portrait-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 491px;
+    height: 587px;
+    border-radius: 50%;
+    background-color: var(--hover);
+}
+
+/* The photo, cropped to an oval */
+.portrait-photo {
+    display: block;
+    width: 456px;
+    height: 545px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* ---------- Title and contact info ---------- */
+
+/* Pushed down so the title lines up lower than the top of the portrait */
+.about-info {
+    flex: 1;
+    margin: 102px 0 0 75px;
+}
+
+/* The green bar runs from here all the way to the right edge of the page */
+.about-title-block {
+    border-bottom: 12px solid var(--neutral);
+    margin: 0 0 0 150px;
+}
+
+.about-title {
+    margin: 0;
+    padding-left: 150px;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100px;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.about-contact {
+    width: 662px;
+    margin: 62px 0 0 300px;
+    font-style: normal;
+}
+
+/* Designer name, green like the other headings */
+.about-name {
+    margin: 0;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 54px;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+/* Each line of contact info and the bio */
+.about-line {
+    margin: 0;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+/* Adds empty space after a line */
+.about-gap {
+    margin-bottom: 42px;
+}
+
+
+/* ---------- Project overview, lists, social media ---------- */
+
+.about-details {
+    margin: 68px 0 0 250px;
+}
+
+/* Heading that sits on its own line: Project overview, Works cited, Social media */
+.about-label {
+    margin: 0;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 54px;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+.about-text {
+    width: 1146px;
+    margin: 0;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+/* Lists on the left, leaf on the right */
+.about-lower {
+    display: flex;
+    justify-content: space-between;
+    margin: 90px 121px 110px 0;
+}
+
+/* Main list: Works cited, Image cited, Fonts Used */
+.about-list {
+    margin: 0;
+    padding-left: 54px;
+    list-style: disc;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+/* Smaller list inside each main list item */
+.about-sublist {
+    margin: 0;
+    padding-left: 32px;
+    list-style: disc;
+}
+
+.about-social {
+    margin-top: 40px;
+}
+
+.about-social-list {
+    margin: 0;
+    padding-left: 85px;
+    list-style: disc;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+/* Social media links are underlined */
+.about-link {
+    color: var(--text);
+    text-decoration: underline;
+}
+
+.about-link:hover {
+    color: var(--hover);
+}
+
+/* Links that look like normal text (address, image credits) */
+.about-link-plain {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.about-link-plain:hover {
+    color: var(--hover);
+}
+
+/* Flipped left to right so the leaf points the same way as the design */
+.about-leaf {
+    width: 582px;
+    height: 582px;
+    transform: scaleX(-1);
+}

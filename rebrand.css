@@ -1,0 +1,425 @@
+/* ---------- Page ---------- */
+
+body {
+    /* Colors used across the site */
+    --neutral: #cdc67e;
+    --darkest: #104121;
+    --darker: #738a3a;
+    --page-bg: #f6ffdf;
+    --text: #5e4d24;
+    --hover: #999461;
+    --white: #ffffff;
+
+    margin: 0;
+    background-color: var(--page-bg);
+    font-family: "Jura", sans-serif;
+    font-size: 28px;
+    color: var(--text);
+      zoom: 0.6;
+}
+
+
+/* ---------- Header ---------- */
+
+.site-header {
+    background-color: var(--page-bg);
+}
+
+/* Logo on the left, site title in the middle */
+.header-top {
+    display: flex;
+    align-items: center;
+    height: 202px;
+}
+
+.logo-link {
+    display: block;
+    margin-left: 24px;
+    width: 161px;
+}
+
+.logo {
+    display: block;
+    width: 161px;
+    height: 161px;
+}
+
+.site-title {
+    flex: 1;
+    margin: 0;
+    /* Right padding balances the logo so the title stays centered on the page */
+    padding-right: 185px;
+  font-family: "Britannic Bold", Georgia, serif;
+    font-size: 64px;
+    font-weight: 400;
+    text-align: center;
+    color: var(--darkest);
+}
+
+.title-italic {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-size: 64px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+/* ---------- Navigation ---------- */
+
+.nav-list {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-item {
+    flex: 1;
+}
+
+.nav-link {
+    display: block;
+    height: 73px;
+    line-height: 73px;
+    background-color: var(--neutral);
+  font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.72px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* Hover color, also used to show which page you are on */
+.nav-link:hover,
+.nav-link-current {
+    background-color: var(--hover);
+    color: var(--neutral);
+}
+
+
+/* ---------- Intro (page title, text, leaf) ---------- */
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 53px;
+}
+
+.intro-main {
+    width: 73%;
+}
+
+/* The green bar under the page title starts at the left edge of the page */
+.title-block {
+    width: 939px;
+    padding-bottom: 16px;
+    border-bottom: 13px solid var(--neutral);
+}
+
+.page-title {
+    margin: 0 0 0 84px;
+  font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 100px;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.intro-text {
+    margin: 54px 0 0 84px;
+}
+
+.leaf {
+    width: 360px;
+    height: 360px;
+    margin: 43px 40px 0 0;
+    transform: rotate(10deg);
+}
+
+.band {
+    display: block;
+    width: 100%;
+    height: 163px;
+    margin-top: 55px;
+    object-fit: cover;
+}
+
+
+/* ---------- Text styles shared by every section ---------- */
+
+/* Green line at the start of each text block */
+.subtitle {
+    margin: 0 0 28px 0;
+  font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+.body-text {
+    margin: 0;
+    font-family: "Jura", sans-serif;
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+
+/* ---------- Research sections ---------- */
+
+/* Each step: big title, short text, then photos, all centered */
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.section-title {
+    margin: 0;
+    padding: 0 100px 16px 100px;
+    border-bottom: 13px solid var(--neutral);
+  font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 100px;
+    letter-spacing: 7px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.section-text {
+    width: 88%;
+    margin-top: 40px;
+    text-align: center;
+}
+
+
+/* ---------- Photos ---------- */
+
+.photo {
+    height: auto;
+    border: 1px solid var(--darker);
+    border-radius: 15px;
+}
+.photo:hover {
+    border-color: var(--hover);
+}
+
+.photo-round {
+    border-radius: 25px;
+}
+
+/* A row of photos. Photos wrap onto a new line when the row is full */
+.photo-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px 0;
+    margin-top: 70px;
+}
+
+/* Row widths (percent of the page) */
+.row-narrow {
+    width: 62%;
+}
+
+.row-medium {
+    width: 71%;
+}
+
+.row-wide {
+    width: 89%;
+}
+
+/* Photo widths (percent of the row they sit in) */
+.photo-half {
+    width: 47%;
+}
+
+.photo-full {
+    width: 100%;
+}
+
+.photo-sm {
+    width: 29%;
+}
+
+.photo-md {
+    width: 34%;
+}
+
+.photo-lg {
+    width: 38%;
+}
+
+.photo-xs {
+    width: 27%;
+}
+
+/* Mind map images are stacked in one column */
+.photo-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+    margin-top: 58px;
+}
+
+.photo-wide {
+    width: 64%;
+}
+
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    min-height: 360px;
+    margin-top: 50px;
+    border-top: 37px solid var(--neutral);
+    background-image: url("images/footer.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.footer-address {
+    padding: 112px 75px 0 0;
+    font-family: "Jura", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    line-height: 30px;
+    text-align: right;
+    color: var(--white);
+}
+
+.footer-line {
+    margin: 0 0 30px 0;
+}
+
+/* =====================================================
+   REBRAND PAGE
+   Everything below is new, only used by rebrand.html
+   ===================================================== */
+
+
+/* ---------- Rebrand intro (brandmark left, title right) ---------- */
+
+.rebrand-intro {
+    display: flex;
+    margin-top: 60px;
+}
+
+.rebrand-brandmark {
+    display: block;
+    width: 508px;
+    height: 508px;
+    margin-left: 102px;
+}
+
+/* Pushed down so the title lines up lower than the brandmark */
+.rebrand-title-area {
+    flex: 1;
+    margin: 206px 0 0 138px;
+}
+
+/* The green bar runs from here all the way to the right edge of the page */
+.rebrand-title-block {
+    border-bottom: 12px solid var(--neutral);
+}
+
+.rebrand-title {
+    margin: 0;
+    padding-left: 232px;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100px;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.rebrand-quote {
+    margin: 37px 0 0 180px;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 2.52px;
+    color: var(--text);
+}
+
+
+/* ---------- Rebrand written content ---------- */
+
+.rebrand-text {
+    width: 83%;
+    margin: 144px 0 100px 149px;
+padding: 0 0 0 80px;
+}
+
+/* Space between each topic (the paragraph spacing below adds to this) */
+.rebrand-section {
+    margin-bottom: 42px;
+}
+
+/* Heading on its own line: About the Company, About the brand, Values */
+.rebrand-label {
+    margin: 0 0 54px 0;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 54px;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+/* Heading that sits on the same line as its text: Mission, Vision, etc. */
+.rebrand-label-inline {
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+/* Body text, also used on the list items */
+.rebrand-paragraph {
+    margin: 0 0 42px 0;
+    font-family: "Jura", sans-serif;
+    font-size: 28px;
+    line-height: 42px;
+    letter-spacing: 2.52px;
+    color: var(--darker);
+}
+
+.rebrand-bold {
+    font-weight: 600;
+}
+
+/* "National Audubon Society" link */
+.rebrand-link {
+    color: var(--text);
+    text-decoration: underline;
+}
+
+.rebrand-link:hover {
+    color: var(--hover);
+}
+
+/* Values bullet list */
+.rebrand-list {
+    margin: 0;
+    padding-left: 85px;
+    list-style: disc;
+}
