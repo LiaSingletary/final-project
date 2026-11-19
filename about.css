@@ -320,7 +320,7 @@ body {
 
 /* Flipped left to right so the leaf points the same way as the design */
 .about-leaf {
-    width: 582px;
-    height: 582px;
+    width: 800px;
+    height: 800px;
     transform: scaleX(-1);
 }

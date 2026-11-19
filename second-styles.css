@@ -384,3 +384,34 @@ body {
 .footer-line {
     margin: 0 0 30px 0;
 }
+
+/* ---------- Back to Top button ---------- */
+
+/* Centers the button above the footer */
+.back-to-top-area {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 50px 0;
+}
+
+.back-to-top {
+    display: block;
+    padding: 0 60px;
+    height: 73px;
+    line-height: 73px;
+    background-color: var(--text);
+    border-radius: 10px;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.72px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--neutral);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.back-to-top:hover {
+    background-color: var(--neutral);
+    color: var(--text);
+}

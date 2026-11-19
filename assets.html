@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura&family=Fira+Sans+Condensed:ital,wght@1,500&display=swap">
 
     <!-- Helvetica Neue Condensed comes from Adobe Fonts. Paste your own kit link here -->
-    <link rel="stylesheet" href="https://use.typekit.net/YOUR-KIT-ID.css">
  <link rel="stylesheet" href="https://use.typekit.net/kau1ocq.css">
+
     <link rel="stylesheet" href="assets.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
         </nav>
     </header>
 
-    <main>
+        <main>
         <article>
 
             <!-- Page title, short description, and leaf -->
@@ -48,11 +48,21 @@
                 <img class="leaf-assets" src="images/leaf-outline-thing.png" alt="Leaf outline">
             </section>
 
-            <!-- Icons -->
+                       <!-- Icons -->
             <section class="gallery gallery-first">
                 <h2 class="page-heading">Iconography Assets</h2>
                 <div class="asset-row row-icons">
-                    <img class="design-photo" src="images/screenshot-1793769130379.png" alt="Collection of leaf and bird icons">
+
+                    <button class="photo-button asset-full" popovertarget="overlay-icons-1">
+                        <img class="design-photo" src="images/screenshot-1793769130379.png" alt="Collection of leaf and bird icons">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-icons-1" popover>
+                        <button class="overlay-close" popovertarget="overlay-icons-1" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769130379.png" alt="Collection of leaf and bird icons">
+                        </button>
+                    </div>
+
                 </div>
             </section>
 
@@ -60,9 +70,37 @@
             <section class="gallery">
                 <h2 class="page-heading">Social media mockup</h2>
                 <div class="asset-row row-social">
-                    <img class="design-photo asset-half" src="images/screenshot-1793769504634.png" alt="Social media post with a rusted building">
-                    <img class="design-photo asset-half" src="images/screenshot-1793769221490.png" alt="Social media post with a wetland sign">
-                    <img class="design-photo asset-half" src="images/screenshot-1793769237628.png" alt="Social media post with the stone nature center building">
+
+                    <button class="photo-button asset-half" popovertarget="overlay-social-1">
+                        <img class="design-photo" src="images/screenshot-1793769504634.png" alt="Social media post with a rusted building">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-social-1" popover>
+                        <button class="overlay-close" popovertarget="overlay-social-1" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769504634.png" alt="Social media post with a rusted building">
+                        </button>
+                    </div>
+
+                    <button class="photo-button asset-half" popovertarget="overlay-social-2">
+                        <img class="design-photo" src="images/screenshot-1793769221490.png" alt="Social media post with a wetland sign">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-social-2" popover>
+                        <button class="overlay-close" popovertarget="overlay-social-2" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769221490.png" alt="Social media post with a wetland sign">
+                        </button>
+                    </div>
+
+                    <button class="photo-button asset-half" popovertarget="overlay-social-3">
+                        <img class="design-photo" src="images/screenshot-1793769237628.png" alt="Social media post with the stone nature center building">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-social-3" popover>
+                        <button class="overlay-close" popovertarget="overlay-social-3" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769237628.png" alt="Social media post with the stone nature center building">
+                        </button>
+                    </div>
+
                 </div>
             </section>
 
@@ -70,9 +108,37 @@
             <section class="gallery">
                 <h2 class="page-heading page-heading-documents">Official Documents mockup</h2>
                 <div class="asset-row row-documents">
-                    <img class="design-photo asset-wide" src="images/screenshot-1793769384363.png" alt="Envelope and letter with the new logo">
-                    <img class="design-photo asset-narrow" src="images/screenshot-1793769267912.png" alt="Business cards with the new logo">
-                    <img class="design-photo asset-letterhead" src="images/screenshot-1793769361132.png" alt="Letterhead with the new logo">
+
+                    <button class="photo-button asset-wide" popovertarget="overlay-document-1">
+                        <img class="design-photo" src="images/screenshot-1793769384363.png" alt="Envelope and letter with the new logo">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-document-1" popover>
+                        <button class="overlay-close" popovertarget="overlay-document-1" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769384363.png" alt="Envelope and letter with the new logo">
+                        </button>
+                    </div>
+
+                    <button class="photo-button asset-narrow" popovertarget="overlay-document-2">
+                        <img class="design-photo" src="images/screenshot-1793769267912.png" alt="Business cards with the new logo">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-document-2" popover>
+                        <button class="overlay-close" popovertarget="overlay-document-2" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769267912.png" alt="Business cards with the new logo">
+                        </button>
+                    </div>
+
+                    <button class="photo-button asset-letterhead" popovertarget="overlay-document-3">
+                        <img class="design-photo" src="images/screenshot-1793769361132.png" alt="Letterhead with the new logo">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-document-3" popover>
+                        <button class="overlay-close" popovertarget="overlay-document-3" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769361132.png" alt="Letterhead with the new logo">
+                        </button>
+                    </div>
+
                 </div>
             </section>
 
@@ -80,12 +146,36 @@
             <section class="gallery gallery-last">
                 <h2 class="page-heading page-heading-brand">brand specifics mockup</h2>
                 <div class="asset-row row-brand">
-                    <img class="design-photo asset-brochure" src="images/screenshot-1793769343187.png" alt="Folded trail map brochure">
-                    <img class="design-photo" src="images/screenshot-1793769175881.png" alt="Website shown on a laptop">
+
+                    <button class="photo-button asset-brochure" popovertarget="overlay-brand-1">
+                        <img class="design-photo" src="images/screenshot-1793769343187.png" alt="Folded trail map brochure">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-brand-1" popover>
+                        <button class="overlay-close" popovertarget="overlay-brand-1" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769343187.png" alt="Folded trail map brochure">
+                        </button>
+                    </div>
+
+                    <button class="photo-button asset-full" popovertarget="overlay-brand-2">
+                        <img class="design-photo" src="images/screenshot-1793769175881.png" alt="Website shown on a laptop">
+                        <span class="photo-tint"></span>
+                    </button>
+                    <div class="overlay" id="overlay-brand-2" popover>
+                        <button class="overlay-close" popovertarget="overlay-brand-2" popovertargetaction="hide">
+                            <img class="overlay-photo" src="images/screenshot-1793769175881.png" alt="Website shown on a laptop">
+                        </button>
+                    </div>
+
                 </div>
             </section>
 
         </article>
+        
+        <!-- Back to top button: the "#" link jumps to the top of the page -->
+        <div class="back-to-top-area">
+            <a class="back-to-top" href="#">Back to Top</a>
+        </div>
     </main>
 
     <footer class="site-footer">

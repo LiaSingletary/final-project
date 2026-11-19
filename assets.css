@@ -393,8 +393,8 @@ body {
     width: 100%;
     height: auto;
     box-sizing: border-box;
-    border: 2px solid #000000;
-    border-radius: 10px;
+    border: 1px solid var(--darker);
+    border-radius: 15px;
 }
 
 /* Dark layer that sits on top of the photo. Invisible until you hover */
@@ -404,7 +404,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    border-radius: 10px;
+    border-radius: 15px;
     background-color: rgba(30, 30, 30, 0);
     transition: background-color 0.2s;
 }
@@ -446,7 +446,7 @@ body {
 .overlay-photo {
     max-width: 80%;
     max-height: 90%;
-    border-radius: 10px;
+    border-radius: 15px;
 }
 
 
@@ -641,4 +641,46 @@ body {
 
 .asset-brochure {
     width: 72%;
+}
+
+/* Hover state from Second styles: the border turns to the hover color.
+   The dark tint on hover is already styled by .photo-tint above */
+.photo-button:hover .design-photo {
+    border-color: var(--hover);
+}
+
+/* Width for a clickable photo that fills its whole row */
+.asset-full {
+    width: 100%;
+}
+
+/* ---------- Back to Top button ---------- */
+
+/* Centers the button above the footer */
+.back-to-top-area {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 50px 0;
+}
+
+.back-to-top {
+    display: block;
+    padding: 0 60px;
+    height: 73px;
+    line-height: 73px;
+    background-color: var(--text);
+    border-radius: 10px;
+    font-family: "helvetica-neue-lt-pro-cond", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.72px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--neutral);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.back-to-top:hover {
+    background-color: var(--neutral);
+    color: var(--text);
 }
